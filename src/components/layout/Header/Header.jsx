@@ -12,7 +12,7 @@ const Header = () => {
             <div className="flex justify-between items-center" style={{width: "20%"}}>
                 <img src={menu} />
                 <Link to="/" className='text-base no-underline text-black'>Home</Link>
-                <Link to="/collections" className='text-base no-underline text-black'>Collections</Link>
+                <Link to="/collections" className='text-base no-underline text-black'>NEW Collections</Link>
                 <Link to="/products" className='text-base no-underline text-black'>Products</Link>
             </div>
             <img src={logo} />

@@ -10,6 +10,9 @@ import img8 from '../../assets/ProductCard1.png'
 import img9 from '../../assets/NewItem2.png'
 import img10 from '../../assets/NewItem1.png'
 
+const IN_STOCK = "In Stock";
+const OUT_OF_STOCK = "Out of stock";
+
 export const productSlice = createSlice({
     name: "products",
     initialState: {
@@ -17,149 +20,146 @@ export const productSlice = createSlice({
             {
                 id: 1,
                 name: "Embroidered Seersucker Shirt",
-                label: "V-Neck T-Shirt",
+                label: "T-Shirt",
                 price: 99,
-                color: null,
+                color: "Grey",
                 section: "Home / New This Week",
-                sizes: null,
+                sizes: "M",
                 isInCart: false,
-                image: img7
+                image: img7,
+                collection: "2026",
+                availability: IN_STOCK
             },
             {
                 id: 2,
                 name: "Basic Slim Fit T-Shirt",
-                label: "Cotton T Shirt",
+                label: "T-Shirt",
                 price: 99,
-                color: "",
+                color: "White",
                 section: "Home / New This Week",
-                sizes: null,
+                sizes: "L",
                 isInCart: false,
-                image: img6
+                image: img6,
+                collection: "2025",
+                availability: IN_STOCK
             },
             {
                 id: 3,
                 name: "Blurred Print T-Shirt",
-                label: "Henley T-Shirt",
+                label: "T-Shirt",
                 price: 99,
-                color: 3,
+                color: "White",
                 section: "Home / New This Week",
-                sizes: null,
+                sizes: "S",
                 isInCart: false,
-                image: img9
+                image: img9,
+                collection: "2026",
+                availability: IN_STOCK
             },
             {
                 id: 4,
                 name: "Full Sleeve Zipper",
-                label: "Crewneck T-Shirt",
+                label: "T-Shirt",
                 price: null,
-                color: "#000",
+                color: "Black",
                 section: "Home / New This Week",
-                sizes: null,
+                sizes: "M",
                 isInCart: false,
-                image: img3
+                image: img3,
+                collection: "2025",
+                availability: IN_STOCK
             },
             {
                 id: 5,
                 name: "Basic Heavy Weight T-shirt",
-                label: "Cotton T Shirt",
+                label: "T-Shirt",
                 price: 199,
-                color: "#000",
+                color: "White",
                 section: "Home / XIV Collections 23-24",
-                sizes: null,
+                sizes: "S",
                 isInCart: false,
-                image: img10
+                image: img10,
+                collection: "2024",
+                availability: IN_STOCK
             },
             {
                 id: 6,
                 name: "Soft Wash straight Fit Jeans",
-                label: "Cotton jeans",
+                label: "Jeans",
                 price: 199,
-                color: "#000",
+                color: "White",
                 section: "Home / XIV Collections 23-24",
-                sizes: null,
+                sizes: "XL",
                 isInCart: false,
-                image: img5
+                image: img5,
+                collection: "2025",
+                availability: OUT_OF_STOCK
             },
             {
                 id: 7,
                 name: "Basic Heavy Weight T-shirt",
-                label: "Cotton T Shirt",
+                label: "T-Shirt",
                 price: 199,
                 section: "Home / XIV Collections 23-24",
-                sizes: null,
+                sizes: "L",
                 isInCart: false,
-                image: img8
+                image: img8,
+                collection: "2026",
+                color: "Green",
+                availability: IN_STOCK
             },
             {
                 id: 8,
                 name: "Basic Slim Fit T-Shirt",
-                label: "Cotton T Shirt",
+                label: "T-Shirt",
                 price: 199,
-                color: "cream / off-white",
+                color: "White",
                 section: "Products listing",
-                sizes: [
-                    "XS",
-                    "S",
-                    "M",
-                    "L",
-                    "XL",
-                    "2X"
-                ],
+                sizes: "S",
                 isInCart: false,
-                image: img1
+                image: img1,
+                collection: "2025",
+                availability: OUT_OF_STOCK
             },
             {
                 id: 9,
                 name: "Basic Heavy Weight T-shirt",
-                label: "Crewneck T-Shirt",
+                label: "T-Shirt",
                 price: 199,
-                color: "black",
+                color: "Black",
                 section: "Products listing",
-                sizes: [
-                    "XS",
-                    "S",
-                    "M",
-                    "L",
-                    "XL",
-                    "2X"
-                ],
+                sizes: "S",
                 isInCart: false,
-                image: img2
+                image: img2,
+                collection: "2026",
+                availability: IN_STOCK
             },
             {
                 id: 10,
                 name: "Full Sleeve Zipper",
-                label: "Cotton T Shirt",
+                label: "T-Shirt",
                 price: 199,
+                color: "Black",
                 section: "Products listing",
-                sizes: [
-                    "XS",
-                    "S",
-                    "M",
-                    "L",
-                    "XL",
-                    "2X"
-                ],
+                sizes: "M",
                 isInCart: false,
-                image: img3
+                image: img3,
+                collection: "2025",
+                availability: IN_STOCK
             },
             {
                 id: 11,
                 name: "Abstract Print T-Shirt",
-                label: "Cotton T Shirt",
+                label: "T-Shirt",
                 price: 99,
+                color: "Black",
                 description: "Relaxed-fit shirt. Camp collar and short sleeves. Button-up front.",
-                sizes: [
-                    "XS",
-                    "S",
-                    "M",
-                    "L",
-                    "XL",
-                    "2X"
-                ],
+                sizes: "M",
                 section: "Product detail page",
                 isInCart: false,
-                image: img4
+                image: img4,
+                collection: "2024",
+                availability: OUT_OF_STOCK
             },
         ]
     },

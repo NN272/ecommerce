@@ -14,7 +14,7 @@ const OrderItem = () => {
                     onClick={() => console.log("gdsfgdsfg")}
                     className="cursor-pointer p-0 text-sm underline underline-offset-4"
                 >
-                    Change
+                    Remove
                 </button>
                 </div>
 
