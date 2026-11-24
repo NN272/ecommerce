@@ -11,7 +11,7 @@ import img9 from '../../assets/NewItem2.png'
 import img10 from '../../assets/NewItem1.png'
 
 export const productSlice = createSlice({
-    name: "product",
+    name: "products",
     initialState: {
         products: [
             {
