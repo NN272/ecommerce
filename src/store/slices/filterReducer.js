@@ -1,4 +1,4 @@
-import { createSlice } from "@reduxjs/toolkit";
+import { createSlice, current } from "@reduxjs/toolkit";
 
 export const filterSlice = createSlice({
     name: "filters",
@@ -6,22 +6,82 @@ export const filterSlice = createSlice({
         filters: [
             {
                 title: "Availability",
-                items: ["In Stock", "Out of stock"],
+                items: [
+                    {
+                        title: "In Stock",
+                        status: false
+                    }, 
+                    {
+                        title: "Out of stock",
+                        status: false
+                    }
+                ],
                 id: 0
             },
             {
                 title: "Category",
-                items: ["T-Shirt", "Hoodie", "Jeans", "Polo shirt", "Jackets"],
+                items: [
+                    {
+                        title: "T-Shirt",
+                        status: false
+                    }, 
+                    { 
+                        title: "Hoodie",
+                        status: false
+                    }, 
+                    {
+                        title: "Jeans",
+                        status: false
+                    },
+                    {
+                        title: "Polo shirt",
+                        status: false
+                    },
+                    {
+                        title: "Jackets",
+                        status: false
+                    }
+                ],
                 id: 1
             },
             {
                 title: "Colors",
-                items: ["Blue", "Black", "White", "Red", "Green"],
+                items: [
+                    {
+                        title: "Blue",
+                        status: false
+                    }, 
+                    {
+                        title: "Black",
+                        status: false
+                    },
+                    {
+                        title: "White",
+                        status: false
+                    },
+                    {
+                        title: "Red",
+                        status: false
+                    }
+                ],
                 id: 2
             },
             {
                 title: "Collections",
-                items: ["2026", "2025", "2024"],
+                items: [
+                    {
+                        title: "2026",
+                        status: false
+                    },
+                    { 
+                        title: "2025",
+                        status: false
+                    },
+                    {
+                        title: "2024",
+                        status: false
+                    }
+                ],
                 id: 3
             },
         ]
@@ -29,9 +89,15 @@ export const filterSlice = createSlice({
     reducers: {
         addFilter: (state, action) => {
             console.log("added");
+        },
+        handleStatus: (state, action) => {
+            const path = state.filters[action.payload.id].items;
+            const filter = (el) => el.title == action.payload.title;
+            state.filters[action.payload.id].items[path.findIndex(filter)].status = action.payload.status;
         }
     }
 });
 
-export const {addFilter} = filterSlice.actions;
+export const {addFilter, handleStatus} = filterSlice.actions;
+export const selectFilters = (state) => state.filters;
 export default filterSlice.reducer;

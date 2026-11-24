@@ -168,7 +168,7 @@ export const productSlice = createSlice({
             console.log("Product");
         },
         cartHandle: (state, action) => {
-            console.log(action.payload);
+            console.log(state);
             if(state.products[action.payload-1].isInCart == false) {
                 state.products[action.payload-1].isInCart = true;
             } else {

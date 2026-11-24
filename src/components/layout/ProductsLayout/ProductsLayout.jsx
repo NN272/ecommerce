@@ -4,8 +4,6 @@ import ProductCard from '../../common/ProductCard/ProductCard';
 import img from '../../../assets/ProductCard1.png'
 
 const ProductsLayout = (props) => {
-    console.log(props);
-
     return (
         <div style={{width: "70%"}}>
             <p className='text-base'>Home/Products</p>
