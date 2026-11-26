@@ -19,7 +19,7 @@ const ProductsLayout = (props) => {
             <p className='text-2xl font-bold'>PRODUCTS</p>
             <SearchInput />
             <div className='flex justify-around flex-wrap'>
-                {filtered.map(item => <ProductCard id={item.id} price={item.price} name={item.name} category={item.label} image={item.image} />)}
+                {filtered.map(item => <ProductCard path={"/item/" + item.id} id={item.id} price={item.price} name={item.name} category={item.label} image={item.image} />)}
             </div>
         </div>
     )

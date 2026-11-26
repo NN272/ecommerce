@@ -19,7 +19,7 @@ createRoot(document.getElementById('root')).render(
       <Routes>
         <Route path="/" element={<App />} />
         <Route path="/products" element={<Products />} />
-        <Route path="/item" element={<Item />} />
+        <Route path="/item/:id" element={<Item />} />
         <Route path="/checkout" element={<Checkout />}>
           <Route path="information" element={<CheckoutInfo />} />
           <Route path="shipping" element={<CheckoutInfo />} />

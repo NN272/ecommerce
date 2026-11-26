@@ -2,6 +2,7 @@ import React from 'react'
 import '../../../styles/ProductCard.css'
 import { useDispatch } from 'react-redux'
 import {cartHandle} from '../../../store/slices/productReducer'
+import { Link } from 'react-router-dom'
 
 const ProductCard = (props) => {
     const dispatch = useDispatch();
@@ -14,11 +15,13 @@ const ProductCard = (props) => {
     return (
         <article className="product-card">
             <div className="product-card__media">
-                <img
-                className="product-card__image"
-                src={props.image}
-                alt={props.name}
-                />
+                <Link to={props.path}>
+                    <img
+                        className="product-card__image"
+                        src={props.image}
+                        alt={props.name}
+                    />
+                </Link>
                 <button
                 type="button"
                 className="product-card__add"

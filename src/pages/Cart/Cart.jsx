@@ -25,11 +25,11 @@ const Cart = () => {
                     <p className='text-base font-bold'>SHOPPING BAG</p>
                     <hr />
                     <div className='w-full flex items-center'>         
-                        {filtered.map(item => <CartItem image={item.image} name={item.name} label={item.label} price={item.price} />)}
+                        {filtered.map(item => <CartItem id={item.id} size={item.sizes} color={item.color.toLowerCase()} image={item.image} name={item.name} label={item.label} price={item.price} />)}
                     </div>
                 </div>
                 <div className='w-[20%] mt-4 border-1 flex justify-center items-center'>
-                    <div className='w-[80%] h-[80%]'>
+                    <div className='w-[80%] min-h-[90%]'>
                         <p className='text-xl'>ORDER SUMMARY</p>
                         <div className='w-full mt-3 flex justify-between'>
                             <p className='text-base'>Subtotal</p>
@@ -49,7 +49,7 @@ const Cart = () => {
                             <p className='text-base text-gray-500'>&nbsp; I agree to the Terms and Conditions</p>
                         </div>
                         <hr />
-                        <Button text="CONTINUE" />
+                        <Button text="CONTINUE" path="checkout/information"/>
                     </div>
                 </div>
             </div>

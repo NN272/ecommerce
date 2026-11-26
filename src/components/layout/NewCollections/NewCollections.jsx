@@ -42,7 +42,7 @@ const NewCollections = () => {
                     </ul>
                 </div>
                 <div>
-                    <p className='text-xl'>Sorts +</p>
+                    <p className='text-xl'></p>
                 </div>
             </div>
             <hr style={{marginTop: "1rem"}}/>

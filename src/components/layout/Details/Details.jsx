@@ -1,9 +1,6 @@
 import React from 'react'
 
-const Details = () => {
-    const title = "Abstract Print Shirt";
-    const price = "$99";
-    const description = "Relaxed-fit shirt. Camp collar and short sleeves. Button-up front.";
+const Details = (props) => {
 
     return (
         <div>
@@ -22,16 +19,16 @@ const Details = () => {
                 </svg>
             </button>
 
-            <h1 className="text-sm font-semibold uppercase tracking-wide">
-                {title}
-            </h1>
-            <p className="mt-3 text-sm font-medium">{price}</p>
+            <p className="text-xl font-semibold uppercase tracking-wide">
+                {props.title}
+            </p>
+            <p className="mt-3 text-sm font-medium">{props.price} $ </p>
             <p className="mt-3 text-xs tracking-wide text-gray-500">
                 MRP incl. of all taxes
             </p>
 
             <p className="mt-10 text-xs font-medium leading-relaxed">
-                {description}
+                {props.description}
             </p>
         </div>
     )

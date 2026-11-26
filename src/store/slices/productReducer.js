@@ -60,7 +60,7 @@ export const productSlice = createSlice({
                 id: 4,
                 name: "Full Sleeve Zipper",
                 label: "T-Shirt",
-                price: null,
+                price: 199,
                 color: "Black",
                 section: "Home / New This Week",
                 sizes: "M",
@@ -136,19 +136,6 @@ export const productSlice = createSlice({
             },
             {
                 id: 10,
-                name: "Full Sleeve Zipper",
-                label: "T-Shirt",
-                price: 199,
-                color: "Black",
-                section: "Products listing",
-                sizes: "M",
-                isInCart: false,
-                image: img3,
-                collection: "2025",
-                availability: IN_STOCK
-            },
-            {
-                id: 11,
                 name: "Abstract Print T-Shirt",
                 label: "T-Shirt",
                 price: 99,
@@ -174,7 +161,7 @@ export const productSlice = createSlice({
             } else {
                 state.products[action.payload-1].isInCart = false;
             }
-        }
+        },
     }
 });
 

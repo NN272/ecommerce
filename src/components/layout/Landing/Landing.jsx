@@ -21,7 +21,7 @@ const Landing = () => {
                     <p className='text-base'>Summer</p>
                     <p className='text-base'>2024</p>
                 </div>
-                <Button text="Go To Shop" />
+                <Button text="Go To Shop" path="products" />
             </div>
             <div style={{width: "60vw"}} className="flex flex-row justify-around items-end h-full">
                 <img style={{height: "30rem", width: "30rem"}} src={Photo1} />

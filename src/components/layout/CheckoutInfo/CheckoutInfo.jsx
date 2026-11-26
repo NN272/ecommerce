@@ -20,7 +20,7 @@ const CheckoutInfo = () => {
                 <input type="text" className='w-70 h-12 mt-3 border-1 border-gray-500 text-base' placeholder='&nbsp;&nbsp;Postal Code'/>
             </div>
             <div className='mt-2 w-70'>
-                <Button text="Shipping" />
+                <Button text="Shipping" path="checkout/shipping" />
             </div>
         </div>
     )
